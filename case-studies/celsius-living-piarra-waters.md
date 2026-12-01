@@ -1,6 +1,5 @@
 ---
 title: Celsius Living - Piarra Waters Website
-slug: celsius-living-piarra-waters-website
 client: Celsius Property Group
 studio_agency: Simtail Solutions
 url: https://piarawaters.celsiusliving.com.au/

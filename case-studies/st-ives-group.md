@@ -1,6 +1,5 @@
 ---
 title: St. Ives Group Website
-slug: st-ives-group-website
 client: St. Ives Group
 studio_agency: Workhouse Advertising
 url: https://stivesgroup.com.au

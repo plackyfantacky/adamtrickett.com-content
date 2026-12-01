@@ -1,6 +1,5 @@
 ---
 title: Inspectivity Website
-slug: inspectivity-website
 client: Inspectivity
 studio_agency: Workhouse Advertising
 url: https://inspectivity.com/
