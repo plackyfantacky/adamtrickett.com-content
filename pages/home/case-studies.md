@@ -1,6 +1,6 @@
 ---
-section: "selectedWork"
-heading: "Selected work"
+section: "case-studies"
+heading: "Case Studies"
 items:
     - "celsius-living-piarra-waters"
     - "st-ives-group"
