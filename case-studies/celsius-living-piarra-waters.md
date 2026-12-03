@@ -1,4 +1,5 @@
 ---
+slug: celsius-living-piarra-waters
 title: Celsius Living - Piarra Waters Website
 client: Celsius Property Group
 studio_agency: Simtail Solutions
@@ -6,6 +7,9 @@ url: https://piarawaters.celsiusliving.com.au/
 year: 2023
 role:
   - Developer
+preview:
+  description: Interactive lot mapping and property content built into a responsive WordPress site.
+  image: ./images/celsius-living-piara-waters/celsius-living-preview.webp
 ---
 Piarra Waters was a residential land estate website for Celsius Living. It was a polished marketing site with a fair bit of complexity behind it, especially around the interactive property map and the layered visual treatment used throughout the design.
 
@@ -20,7 +24,6 @@ The hardest part of this project was making the design behave responsively. A lo
 It looked simple once it worked, but it took a lot of tuning to stop things from drifting, overlapping, or falling apart across different screen sizes.
 
 One unexpected part of the process was how often the design had to be tested at very large screen sizes. Some stakeholder feedback came from reviewing the site on conference room projectors and 4K monitors, which exposed layout issues that would not have been obvious at standard desktop widths.
-
 ## The build
 The main technical feature was the interactive property map. Each clickable section of the map represented an individual property lot, and each one was connected to a WordPress custom post type with custom fields for details such as area, frontage, address, and supporting documents. The individual lot URLs were hidden, because these records were not meant to behave like normal public pages. They existed to power the map and browsing experience.
 

@@ -1,11 +1,15 @@
 ---
 title: St. Ives Group Website
+slug: st-ives-group
 client: St. Ives Group
 studio_agency: Workhouse Advertising
 url: https://stivesgroup.com.au
 year: 2024
 role:
   - Developer
+preview:
+  description: A large WordPress site build using the block editor, custom templates, mega navigation, resource content, responsive implementation, and QA.
+  image: ./images/st-ives-group/st-ives-group-preview.webp
 ---
 St. Ives Group is a retirement lifestyle provider with locations across metro Perth and Albany. 
 
