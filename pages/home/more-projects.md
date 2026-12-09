@@ -7,7 +7,7 @@ items:
     - "empire-group-wa"
     - "guarda-systems"
     - "miw"
-    - "promotion-health-staff-pages"
+    - "promotion-health-staff-page"
     - "tanafloc-australia"
     - "twilight-dreams"
 ---
