@@ -1,15 +1,14 @@
 ---
 title: Inspectivity Website
-slug: inspectivity
+description: A large WordPress site rebuild covering more than 80 pages, reusable templates, mega navigation, responsive fixes, and extensive QA.
 client: Inspectivity
 studio_agency: Workhouse Advertising
 url: https://inspectivity.com/
 year: 2024
 role:
   - Developer
-preview:
-  description: A large WordPress site rebuild covering more than 80 pages, reusable templates, mega navigation, responsive fixes, and extensive QA.
-  image: ./images/inspectivity/inspectivity-preview.webp
+images:
+  - ./images/inspectivity/inspectivity-preview.webp
 ---
 Inspectivity is a SaaS platform built for commercial and industrial teams that need to move inspection and maintenance paperwork into a more structured digital workflow. Inspectivity sits in a practical, operations-heavy space, so the website needed to explain the product clearly while also showing how it could be used in real-world inspection and maintenance workflows.
 ## The Brief

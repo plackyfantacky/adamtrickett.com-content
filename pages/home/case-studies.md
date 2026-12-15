@@ -2,7 +2,7 @@
 section: "case-studies"
 heading: "Case Studies"
 items:
-    - "celsius-living-piarra-waters"
+    - "celsius-living-piara-waters"
     - "st-ives-group"
     - "inspectivity"
     - "the-pilates-league"

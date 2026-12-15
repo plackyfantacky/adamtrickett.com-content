@@ -1,15 +1,14 @@
 ---
-slug: pretty-penny-finance
 title: Pretty Penny Finance Website
+description: An interactive loan repayment calculator with financial data sourced from Google Sheets and cached within an existing WordPress website.
 client: Pretty Penny Finance
 studio_agency: Simtail Solutions
 url: https://prettypennyfinance.com.au/
 year: 2023
 role:
   - Developer
-preview:
-  description: An interactive loan repayment calculator with financial data sourced from Google Sheets and cached within an existing WordPress website.
-  image: ./images/pretty-penny-finance/pretty-penny-finance-preview.webp
+images:
+  - ./images/pretty-penny-finance/pretty-penny-finance-preview.webp
 ---
 Pretty Penny Finance is a finance brokerage specialising in loans for cosmetic surgery, general and cosmetic dentistry, and fertility treatments. Their website was designed to help prospective borrowers explore their financing options, estimate loan repayments, and begin the application process online.
 

@@ -1,6 +1,6 @@
 ---
-slug: loop-upcycling  
 title: Loop Upcycling - Donations System  
+description: A WooCommerce-based donations system designed and integrated into an existing WordPress website, with custom donation amounts and a consistent visual experience throughout.  
 client: Loop Upcycling  
 studio_agency: Studio22  
 url: https://loop.org.au/make-a-donation/
@@ -8,9 +8,8 @@ year: 2024
 role:
 - Designer
 - Developer
-preview:
-  description: A WooCommerce-based donations system designed and integrated into an existing WordPress website, with custom donation amounts and a consistent visual experience throughout.  
-  image: ./images/loop-upcycling/loop-upcycling-preview.webp
+images:
+  - ./images/loop-upcycling/loop-upcycling-preview.webp
 ---
 Loop Upcycling is a Western Australian social enterprise that tackles two very different problems through a single business model. By transforming discarded corporate uniforms and textiles into new products, Loop reduces textile waste while providing employment, training, and skills development opportunities for people who face barriers to entering the workforce.
 

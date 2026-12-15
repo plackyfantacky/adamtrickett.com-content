@@ -1,6 +1,6 @@
 ---
-slug: the-pilates-league  
 title: The Pilates League Website  
+description: An existing WordPress website brought through extensive redesign, responsive development, content reorganisation, and launch, followed by ongoing technical improvements and client support.
 client: The Pilates League  
 studio_agency: Studio22  
 url: https://thepilatesleague.com.au
@@ -8,9 +8,8 @@ year: 2025
 role:
 - Designer
 - Developer
-preview:  
-  description: An existing WordPress website brought through extensive redesign, responsive development, content reorganisation, and launch, followed by ongoing technical improvements and client support.
-  image: ./images/the-pilates-league/the-pilates-league-preview.webp
+images:  
+  - ./images/the-pilates-league/the-pilates-league-preview.webp
 ---
 The Pilates League is a Perth-based Pilates instructor training company offering professional education, workshops, and certification pathways for instructors. 
 
