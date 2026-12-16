@@ -6,9 +6,30 @@ studio_agency: Simtail Solutions
 url: https://piarawaters.celsiusliving.com.au/
 year: 2023
 role:
-  - Developer
+    - Developer
 images:
-  - ./images/celsius-living-piara-waters/celsius-living-piara-waters-preview.webp
+  preview:
+    src: ./images/celsius-living-piara-waters/preview.webp
+    alt: Celsius Living website homepage
+  masterplan:
+    src: ./images/celsius-living-piara-waters/masterplan.webp
+    alt: Piara Waters estate masterplan
+  about_desktop:
+    src: ./images/celsius-living-piara-waters/about-celsius-desktop.webp
+    alt: About Selsius page (desktop view)
+  about_tablet:
+    src: ./images/celsius-living-piara-waters/about-celsius-tablet.webp
+    alt: About Selsius page (tablet view)
+  about_mobile:
+    src: ./images/celsius-living-piara-waters/about-celsius-mobile.webp
+    alt: About Selsius page (mobile view)
+  map_desktop:
+    src: ./images/celsius-living-piara-waters/for-sale-desktop.webp
+    alt: For Sale page (desktop view). This page contains a maps of selectable properties and filters on the left side.
+  map_mobile:
+    src: ./images/celsius-living-piara-waters/for-sale-mobile.webp
+    alt: For Sale page (desktop view). This version of the page moves the map below the filters.
+
 ---
 <!-- section: intro -->
 Piara Waters was a residential land estate website for Celsius Living. It was a polished marketing site with a fair bit of complexity behind it, especially around the interactive property map and the layered visual treatment used throughout the design.

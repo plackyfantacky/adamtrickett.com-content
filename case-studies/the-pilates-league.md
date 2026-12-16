@@ -8,8 +8,10 @@ year: 2025
 role:
 - Designer
 - Developer
-images:  
-  - ./images/the-pilates-league/the-pilates-league-preview.webp
+images:
+  preview:
+    src: ./images/the-pilates-league/the-pilates-league-preview.webp
+    alt: The Pilates League homepage
 ---
 The Pilates League is a Perth-based Pilates instructor training company offering professional education, workshops, and certification pathways for instructors. 
 

@@ -8,7 +8,9 @@ year: 2024
 role:
   - Developer
 images:
-  - ./images/st-ives-group/st-ives-group-preview.webp
+  preview:
+    src: ./images/st-ives-group/st-ives-group-preview.webp
+    alt: St. Ives Group homepage
 ---
 St. Ives Group is a retirement lifestyle provider with locations across metro Perth and Albany. 
 

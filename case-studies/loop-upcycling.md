@@ -9,7 +9,9 @@ role:
 - Designer
 - Developer
 images:
-  - ./images/loop-upcycling/loop-upcycling-preview.webp
+  preview:
+    src: ./images/loop-upcycling/loop-upcycling-preview.webp
+    alt: Loop Upcycling donations page
 ---
 Loop Upcycling is a Western Australian social enterprise that tackles two very different problems through a single business model. By transforming discarded corporate uniforms and textiles into new products, Loop reduces textile waste while providing employment, training, and skills development opportunities for people who face barriers to entering the workforce.
 

@@ -8,7 +8,9 @@ year: 2023
 role:
   - Developer
 images:
-  - ./images/pretty-penny-finance/pretty-penny-finance-preview.webp
+  preview:
+    src: ./images/pretty-penny-finance/pretty-penny-finance-preview.webp
+    alt: Pretty Penny Finance homepage
 ---
 Pretty Penny Finance is a finance brokerage specialising in loans for cosmetic surgery, general and cosmetic dentistry, and fertility treatments. Their website was designed to help prospective borrowers explore their financing options, estimate loan repayments, and begin the application process online.
 

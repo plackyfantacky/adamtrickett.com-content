@@ -8,7 +8,9 @@ year: 2024
 role:
   - Developer
 images:
-  - ./images/inspectivity/inspectivity-preview.webp
+  preview:
+    src: ./images/inspectivity/inspectivity-preview.webp
+    alt: Inspectivity homepage
 ---
 Inspectivity is a SaaS platform built for commercial and industrial teams that need to move inspection and maintenance paperwork into a more structured digital workflow. Inspectivity sits in a practical, operations-heavy space, so the website needed to explain the product clearly while also showing how it could be used in real-world inspection and maintenance workflows.
 ## The Brief
